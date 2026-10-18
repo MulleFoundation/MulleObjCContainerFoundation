@@ -3,12 +3,13 @@
    {
       description="🛍 Container classes like NSArray, NSSet, NSDictionary";
       domain="github";
+      language="c";
+      dialect="objc";
       name="MulleObjCContainerFoundation";
       user="MulleFoundation";
       repo="MulleObjCContainerFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCContainerFoundation";
       license="BSD-3-Clause";
-      version="0.26.0";
    };
    dependencies =
    (
@@ -23,9 +24,9 @@
       {
          description="📒 Lists mulle-objc runtime information contained in executables.";
          domain="github";
-         name="mulle-objc-list";
-         repo="mulle-objc-list";
-         url="https://github.com/mulle-objc/mulle-objc-list";
+         name="mulle-objc-tools";
+         repo="mulle-objc-tools";
+         url="https://github.com/mulle-objc/mulle-objc-tools";
          user="mulle-objc";
       }
    );
