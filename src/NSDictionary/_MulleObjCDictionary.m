@@ -101,9 +101,9 @@
    while( count)
    {
       [coder decodeValueOfObjCType:@encode( id)
-                                at:&pair.value];
-      [coder decodeValueOfObjCType:@encode( id)
                                 at:&pair.key];
+      [coder decodeValueOfObjCType:@encode( id)
+                                at:&pair.value];
       if( ! pair.key || ! pair.value)
          MulleObjCThrowInvalidArgumentExceptionUTF8String( "nil key or value");
 

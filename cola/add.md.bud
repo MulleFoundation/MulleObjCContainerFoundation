@@ -7,7 +7,7 @@ specifically do not want to link against `MulleFoundation`.**
 
 ### Add as an individual component
 
-Use [mulle-sde](//github.com/mulle-sde) to add {{ project.name }} to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add {{ project.name }} to your project:
 
 ``` sh
 mulle-sde add {{ project.domain }}:{{ project.user }}/{{ project.repo }}
