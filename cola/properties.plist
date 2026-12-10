@@ -10,6 +10,7 @@
       repo="MulleObjCContainerFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCContainerFoundation";
       license="BSD-3-Clause";
+      version="0.26.1";
    };
    dependencies =
    (

@@ -1,3 +1,13 @@
+### 0.26.1
+
+
+
+* Point the "Add as an individual component" and "Install" instructions to the mulle-sde documentation site instead of the old GitHub URL
+
+
+
+* NSDictionary deserialization now reads the key before the value, matching the encoding order, so decoded dictionaries no longer swap keys and values
+
 ## 0.26.0
 
 
